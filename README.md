@@ -54,6 +54,7 @@ HCCGNet/
 ```
 
 # Dataset
+The archived code and raw dataset are permanently available on Zenodo: https://doi.org/10.5281/zenodo.21661348.
 
 The repository expects
 
